@@ -1,0 +1,38 @@
+
+/* Splash overlay styles */
+.splashOverlay{
+  position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg, rgba(2,6,23,0.85), rgba(6,18,26,0.7));
+  z-index:9999;backdrop-filter: blur(6px);
+}
+.splashInner{text-align:center;color:#e6f7f7;padding:40px;border-radius:16px}
+.splashTitle{font-size:24px;margin-bottom:20px;animation: fadeInDown 900ms ease}
+.splashBtn{padding:14px 22px;border-radius:12px;border:0;background:linear-gradient(90deg,#7c3aed,#06b6d4);color:white;font-weight:700;cursor:pointer;transform:translateY(0);animation: pulse 1400ms infinite;}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes fadeInDown{0%{opacity:0;transform:translateY(-18px)}100%{opacity:1;transform:translateY(0)}}
+
+/* Clean minimal styles */
+:root{--bg:#f6f7fb;--accent:#0ea5a4;--muted:#6b7280}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:#042029}
+.container{max-width:1000px;margin:36px auto;padding:20px}
+.hero{display:flex;justify-content:space-between;align-items:center}
+.main{display:flex;gap:18px;margin-top:20px}
+.chat{flex:2;background:#fff;padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,0.06)}
+.side{flex:1;background:#fff;padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,0.06)}
+.chatWindow{height:320px;overflow:auto;background:#f3faf9;padding:10px;border-radius:8px}
+textarea{width:100%;min-height:80px;margin-top:10px;padding:10px;border-radius:8px;border:1px solid rgba(2,6,23,0.05)}
+.row{display:flex;gap:8px;margin-top:8px}
+button{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;border:0;cursor:pointer}
+button.muted{background:transparent;border:1px solid rgba(2,6,23,0.06);color:var(--muted)}
+.line{margin-bottom:8px}
+.line.assistant div{background:#eef9f8;padding:8px;border-radius:8px}
+.line.user div{background:#fff;padding:8px;border-radius:8px;border:1px solid rgba(2,6,23,0.04)}
+
+
+/* Splash enhancements */
+.splashCanvas{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:9998}
+.splashInner{position:relative;z-index:9999;backdrop-filter: blur(2px)}
+.splashTitle{font-size:26px;margin-bottom:20px;display:inline-block}
+.splashTitle span{display:inline-block;opacity:0;transform:translateY(12px) scale(0.98);animation: letterPop 900ms forwards}
+@keyframes letterPop{to{opacity:1;transform:translateY(0) scale(1)}}
+.splashBtn{padding:14px 24px;border-radius:12px;border:0;background:linear-gradient(90deg,#7c3aed,#06b6d4);color:white;font-weight:700;cursor:pointer;box-shadow:0 12px 40px rgba(12,12,60,0.18)}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rayzel AI — Home</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="brand">
+        <h1>Rayzel</h1>
+        <p class="tag">A beautiful AI platform — made for you, Rayzel.</p>
+      </div>
+      <nav>
+        <button id="signinBtn" class="ghost">Sign in</button>
+      </nav>
+    </header>
+
+    <section class="grid">
+      <aside class="sidebar card">
+        <div class="profile">
+          <div class="avatar">R</div>
+          <div>
+            <div id="userName">Guest</div>
+            <div id="userEmail" class="muted small"></div>
+          </div>
+        </div>
+        <hr/>
+        <div class="menu">
+          <button data-view="chat" class="menuBtn active">Chat</button>
+          <button data-view="memory" class="menuBtn">Memory</button>
+          <button data-view="uploads" class="menuBtn">Uploads</button>
+          <button data-view="settings" class="menuBtn">Settings</button>
+        </div>
+      </aside>
+
+      <section class="main card">
+        <div id="view-chat" class="view">
+          <h2>Chat</h2>
+          <div id="chatStream" class="chatStream"></div>
+          <textarea id="chatInput" placeholder="Ask Rayzel anything..."></textarea>
+          <div class="row">
+            <button id="sendBtn">Send</button>
+            <button id="streamBtn" class="muted">Stream</button>
+          </div>
+        </div>
+
+        <div id="view-memory" class="view hidden">
+          <h2>Memory</h2>
+          <textarea id="memoryText" placeholder="Tell Rayzel to remember something..."></textarea>
+          <div class="row">
+            <button id="rememberBtn">Remember</button>
+            <button id="queryMemBtn" class="muted">Query</button>
+          </div>
+          <pre id="memoryResults" class="log"></pre>
+        </div>
+
+        <div id="view-uploads" class="view hidden">
+          <h2>Uploads</h2>
+          <input id="fileInput" type="file" />
+          <div class="row"><button id="uploadBtn">Upload & Analyze</button></div>
+          <pre id="uploadResult" class="log"></pre>
+        </div>
+
+        <div id="view-settings" class="view hidden">
+          <h2>Settings</h2>
+          <p class="muted small">Set your account, API keys, or connect billing in the server environment.</p>
+          <pre id="serverInfo" class="log"></pre>
+        </div>
+      </section>
+    </section>
+
+    <footer class="footer muted">Made with ❤️ — Rayzel AI</footer>
+  </main>
+  <script src="/client.js"></script>
+</body>
+</html>
